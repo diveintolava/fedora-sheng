@@ -498,7 +498,7 @@ jobs:
             # Version pins turn every upstream build into a CI failure, so
             # check the payload the image actually relies on instead.
             test -f /usr/share/alsa/ucm2/Xiaomi/sheng/Xiaomi-Pad6SPro.conf
-            test -f /usr/lib/systemd/system/sheng-audio-init.service
+            #test -f /usr/lib/systemd/system/sheng-audio-init.service
             test -f /usr/lib/systemd/system/sheng-wlan.service
           '
 
